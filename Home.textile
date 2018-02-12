@@ -1,0 +1,46 @@
+Welcome to the stratego-gamblers wiki!
+                                               Winning Flow(By Flag Capturing)
+
+Set-Up Phase
+	View the grid
+
+As a Player, 
+I want to see the grid, 
+so that I can place my army.
+
+As a Player,
+I want to see my army,
+so that I can set my field.
+------------------------------------------------------------------------------------------------
+Deploy army on battlefield
+
+As a Player, 
+I want to select a particular piece,
+so that I can place it on field.
+
+As a Player, 
+I want to select the location,
+so that I can place my selected piece on that location.
+
+As a Player,
+I want to deploy the whole army,
+so that I can start the game.
+
+As a Player,
+I want to select a deployed piece,
+so that I can remove it from battlefield.
+
+As a Player,
+I want to select one piece,
+so that I can swap it with another selected piece.
+------------------------------------------------------------------------------------------------
+	Get ready for battle
+
+As a Player,
+I want to announce that I’m ready,
+so that game can be started.
+
+As a Player,
+I want to know whether the opponent is ready,
+so that I can get game status.
+
