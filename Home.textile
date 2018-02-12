@@ -1,5 +1,4 @@
-Welcome to the stratego-gamblers wiki!
-                                               Winning Flow(By Flag Capturing)
+Winning Flow(By Flag Capturing)
 
 Set-Up Phase
 	View the grid
@@ -43,4 +42,115 @@ so that game can be started.
 As a Player,
 I want to know whether the opponent is ready,
 so that I can get game status.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Playing Phase
+	View the complete battlefield
+
+As a Player,
+I want to see the whole battlefield,
+so that I can make my move.
+
+As a Player,
+I want to see my army on battlefield,
+so that I can make my move.
+
+As a Player,
+I want to see opponent army’s location on battlefield,
+so that I can build my strategy.
+------------------------------------------------------------------------------------------------
+Move a playing piece
+
+As a Player,
+I want to select a piece,
+so that I can get its potential moves.
+
+As a Player,
+I want to move my selected piece at a potential location,
+so that I can continue with my strategy.
+
+As a Player,
+I want to attack an opponent piece,
+so that I can kill it.
+------------------------------------------------------------------------------------------------
+Winning condition
+
+As a Player,
+I want to attack on (capture) flag,
+so that I can so that I can win the game.
+
+As a Player,
+I want to be notified about my victory,
+so that I can celebrate my victory.
+
+
+Losing Condition
+
+As a Player,
+I want to be notified as I lost the game
+So that I can quit the game or try another game
+
+Draw(tie) game condition
+
+As a Player,
+I want to notify as Game draw
+So that I can quit the game or try another game
+
+
+
+
+Pre-Setup
+
+Entrance to the Game
+----------------------------
+As a Player,
+I want to start the game
+So that I can enter into the game
+
+Create a new Game
+----------------------------
+As a Player,
+I want to create a new game
+So that I can play with my chosen opponent
+
+As a Player,
+I want a game Id
+So that I can share with my opponent to join same game
+
+Join a existing game
+-----------------------------
+As a Player,
+I want to join an existing  game
+So that I can play the game with my chosen friend
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
