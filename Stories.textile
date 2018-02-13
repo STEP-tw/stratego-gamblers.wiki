@@ -1,4 +1,27 @@
-Winning Flow(By Flag Capturing)
+##H2 Pre-Setup
+
+###H3 Entrance to the Game
+----------------------------
+As a Player,
+I want to start the game
+So that I can enter into the game
+
+Create a new Game
+----------------------------
+As a Player,
+I want to create a new game
+So that I can play with my chosen opponent
+
+As a Player,
+I want a game Id
+So that I can share with my opponent to join same game
+
+Join an existing game
+-----------------------------
+As a Player,
+I want to join an existing  game
+So that I can play the game with my chosen friend
+
 
 Set-Up Phase
 	View the grid
@@ -15,7 +38,7 @@ Deploy army on battlefield
 
 As a Player, 
 I want to select a particular piece,
-so that I can place it on field.
+so that I can place it on the field.
 
 As a Player, 
 I want to select the location,
@@ -27,7 +50,7 @@ so that I can start the game.
 
 As a Player,
 I want to select a deployed piece,
-so that I can remove it from battlefield.
+so that I can remove it from the battlefield.
 
 As a Player,
 I want to select one piece,
@@ -110,29 +133,6 @@ So that I can quit the game or try another game
 
 
 
-Pre-Setup
-
-Entrance to the Game
-----------------------------
-As a Player,
-I want to start the game
-So that I can enter into the game
-
-Create a new Game
-----------------------------
-As a Player,
-I want to create a new game
-So that I can play with my chosen opponent
-
-As a Player,
-I want a game Id
-So that I can share with my opponent to join same game
-
-Join a existing game
------------------------------
-As a Player,
-I want to join an existing  game
-So that I can play the game with my chosen friend
 
 
 
