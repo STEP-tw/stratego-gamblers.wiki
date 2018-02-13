@@ -1,6 +1,6 @@
-##H2 Pre-Setup
+ Pre-Setup
 
-###H3 Entrance to the Game
+ Entrance to the Game
 ----------------------------
 As a Player,
 I want to start the game
