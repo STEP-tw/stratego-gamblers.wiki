@@ -1,1 +1,4 @@
-Guidelines: [click here](Guide)
+# STRATEGO-GAMBLERS
+***
+### [Guidelines](Guide)
+### [Stories](Stories)
