@@ -1,13 +1,16 @@
- Pre-Setup
+ ## Pre-Setup
+===================
 
- Entrance to the Game
-----------------------------
+### Entrance to the Game
+
 As a Player,
 I want to start the game
 So that I can enter into the game
 
-Create a new Game
-----------------------------
+------------------------------------------------------------------------------------------------
+
+### Create a new Game
+
 As a Player,
 I want to create a new game
 So that I can play with my chosen opponent
@@ -16,15 +19,20 @@ As a Player,
 I want a game Id
 So that I can share with my opponent to join same game
 
-Join an existing game
------------------------------
+------------------------------------------------------------------------------------------------
+
+### Join an existing game
+
 As a Player,
 I want to join an existing  game
 So that I can play the game with my chosen friend
+------------------------------------------------------------------------------------------------
 
+## Set-Up Phase
+==================
 
-Set-Up Phase
-	View the grid
+	### View the grid
+
 
 As a Player, 
 I want to see the grid, 
@@ -34,7 +42,8 @@ As a Player,
 I want to see my army,
 so that I can set my field.
 ------------------------------------------------------------------------------------------------
-Deploy army on battlefield
+
+### Deploy army on battlefield
 
 As a Player, 
 I want to select a particular piece,
@@ -56,7 +65,8 @@ As a Player,
 I want to select one piece,
 so that I can swap it with another selected piece.
 ------------------------------------------------------------------------------------------------
-	Get ready for battle
+
+	### Get ready for battle
 
 As a Player,
 I want to announce that I’m ready,
@@ -67,19 +77,11 @@ I want to know whether the opponent is ready,
 so that I can get game status.
 
 
+------------------------------------------------------------------------------------------------
 
 
-
-
-
-
-
-
-
-
-
-Playing Phase
-	View the complete battlefield
+## Playing Phase
+	### View the complete battlefield
 
 As a Player,
 I want to see the whole battlefield,
@@ -93,7 +95,7 @@ As a Player,
 I want to see opponent army’s location on battlefield,
 so that I can build my strategy.
 ------------------------------------------------------------------------------------------------
-Move a playing piece
+### Move a playing piece
 
 As a Player,
 I want to select a piece,
@@ -107,7 +109,7 @@ As a Player,
 I want to attack an opponent piece,
 so that I can kill it.
 ------------------------------------------------------------------------------------------------
-Winning condition
+### Winning condition
 
 As a Player,
 I want to attack on (capture) flag,
@@ -118,13 +120,13 @@ I want to be notified about my victory,
 so that I can celebrate my victory.
 
 
-Losing Condition
+### Losing Condition
 
 As a Player,
 I want to be notified as I lost the game
 So that I can quit the game or try another game
 
-Draw(tie) game condition
+### Draw(tie) game condition
 
 As a Player,
 I want to notify as Game draw
