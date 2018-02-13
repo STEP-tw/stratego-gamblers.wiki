@@ -47,7 +47,7 @@ Stratego/
 ├─ .editorconfig
 ├─ package.json
 ├─ server.js
-└─ pre-push.sh
+└─ pre-commit.sh
 ```
 #### Setup for development ####
  To contribute for this project you should follow this process:-
@@ -55,9 +55,9 @@ Stratego/
  ```
  > git clone https://github.com/STEP-tw/stratego-gamblers.git
  ```
-2. Create a softlink to pre-push hook file from hooks folder
+2. Create a softlink to pre-commit hook file from hooks folder
  ```
-  > ln -s ./pre-push.sh .git/hooks/pre-push
+  > ln -s ./pre-commit.sh .git/hooks/pre-commit
  ```
 3. Install dependencies
  ```bash
