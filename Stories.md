@@ -1,6 +1,6 @@
 
 ## Pre-Setup
-### Entrance to the Game
+### Entrance to the game
 
 >As a Player,  
 I want to start the game,  
@@ -15,7 +15,7 @@ Then I should enter the game._”
 
 ------------------
 
-### Create a new Game
+### Create a new game
 
 >As a Player,  
 I want to create a new game,  
