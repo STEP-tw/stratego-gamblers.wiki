@@ -24,12 +24,12 @@ So that I can play with my chosen opponent
 > #### Acceptance Criteria :
 
 >* ##### Scenario : Player wants to create a new game.
-	“_Given I’m on play game page,  
+“_Given I’m on play game page,  
  When I click on create game,  
 Then I should get my own new game_”
 
 >* ##### Scenario: Player wants a key so that he can share it with his friend.
-	“_Given I’m on play game page,  
+“_Given I’m on play game page,  
 When I click on create game,  
 Then I should get a key to share it with my friend and ask him to join_”
 
@@ -43,7 +43,7 @@ So that I will start placing my army.
 > #### Acceptance Criteria :
 
 >* ##### Scenario : Player wants to know his opponent status of join
-	“_Given I’m on play game page,  
+“_Given I’m on play game page,  
  When I click on create game,  
 Then I can know whether my opponent has joined game or not_”
 
