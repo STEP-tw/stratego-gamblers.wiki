@@ -57,7 +57,7 @@ Stratego/
  ```
 2. Install dependencies
  ```
-  > npm build
+  > npm run-script build
  ```
 3. start server
  ```
