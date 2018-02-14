@@ -8,7 +8,7 @@
 * View setup page
 * Positioning Army
 * Ready for battle
-* Waiting message
+* Display waiting message
 * Playing piece details
 
 ## Playing Phase
