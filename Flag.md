@@ -1,4 +1,4 @@
-## flag piece
+## Flag Piece
 ### Properties
 * `rank` rank of playing piece
 
