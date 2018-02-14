@@ -1,16 +1,16 @@
 ## flag piece
 ### Properties
-`rank` rank of playing piece
+* `rank` rank of playing piece
 
-`team` team name of that piece
+* `team` team name of that piece
 
-`pieceId` unique id of each player
+* `pieceId` unique id of each player
 
-`name` name of that piece
+* `name` name of that piece
 
 ------------------
 ### Methods
 
-`attackedBy` gives back self as killed/captured piece
+* `attackedBy` gives back self as killed/captured piece
 
-`isMovable` returns false
+* `isMovable` returns false
