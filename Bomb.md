@@ -1,4 +1,4 @@
-## bomb model
+## Bomb Model
 ### Properties
 * `rank` rank of playing piece
 
