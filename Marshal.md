@@ -1,4 +1,4 @@
-## marshal
+## Marshal
 ### Properties
 
 ### Same as default playing piece
