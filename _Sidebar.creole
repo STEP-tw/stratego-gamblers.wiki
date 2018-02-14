@@ -1,4 +1,5 @@
 STRATEGO
+# [[Home|Home]]
 # [[How To Play|How To Play]]
 # [[Game-Flow-Diagram|Game-Flow-Diagram]]
 # [[User Journey|User Journey]]
@@ -18,5 +19,5 @@ STRATEGO
    ## [[Spy|Spy]]
  ## [[Battlefield|Battlefield]]
  ## [[Position|Position]]
-#[[Code style |Code style]]
+# [[Code style |Code style]]
 # [[Contributers|Contributers]]
