@@ -1,19 +1,19 @@
 ## piece model
 
 ### Properties
-`rank` rank of playing piece
+* `rank` rank of playing piece
 
-`team` team name of that piece
+* `team` team name of that piece
 
-`pieceId` unique id of each player
+* `pieceId` unique id of each player
 
-`name` name of that piece
+* `name` name of that piece
 
 ------------------
 ### Methods
 
-`attackedBy` result of battle between itself and given attacker
+* `attackedBy` result of battle between itself and given attacker.
 
-`getPotentialMoves` gives back potential moves of itself when given its current location and all occupied pieces
+* `getPotentialMoves` gives back potential moves of itself when given its current location and all occupied pieces.
 
-`isMovable` returns false
+* `isMovable` returns whether the piece is movable or not.
