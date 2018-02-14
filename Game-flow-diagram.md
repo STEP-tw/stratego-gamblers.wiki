@@ -1,1 +1,1 @@
-## image of flow chart
+![Game Flow Diagram](img/game-flow.jpg)
