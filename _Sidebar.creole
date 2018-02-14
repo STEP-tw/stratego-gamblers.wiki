@@ -18,4 +18,4 @@ STRATEGO
  ## [[Battlefield|Battlefield]]
  ## [[Position|Position]]
 # [[Contributers|Contributers]]
-
+#[[Features|Features]]
