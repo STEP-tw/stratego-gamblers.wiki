@@ -4,6 +4,7 @@ STRATEGO
 # [[User Journey|User Journey]]
 # [[Mockup|Mockup]]
 # [[Stories|Stories]]
+#[[Features|Features]]
 # Models
  ## [[Game|Game]]
  ## [[Player|Player]]
@@ -18,4 +19,3 @@ STRATEGO
  ## [[Battlefield|Battlefield]]
  ## [[Position|Position]]
 # [[Contributers|Contributers]]
-#[[Features|Features]]
