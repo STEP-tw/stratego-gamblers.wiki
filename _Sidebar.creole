@@ -1,6 +1,6 @@
 STRATEGO
 # [[How To Play|How To Play]]
-# [[Game-flow-diagram|Game-Flow-Diagram]]
+# [[Game-Flow-Diagram|Game-Flow-Diagram]]
 # [[User Journey|User Journey]]
 # [[Mockup|Mockup]]
 # [[Stories|Stories]]
