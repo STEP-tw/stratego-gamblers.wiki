@@ -6,7 +6,7 @@
 
 ## Setup Phase
 * View setup page
-* Positioning Army
+* Positioning army
 * Ready for battle
 * Display waiting message
 * Playing piece details
