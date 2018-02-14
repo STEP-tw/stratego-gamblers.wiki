@@ -11,7 +11,7 @@ So that I can enter into the game
 >* ##### Scenario : New player wants to play the game.
 “_Given I’m on the landing page of the game,  
 When I click on Play Game button,  
-Then I can enter the game._”
+Then I should enter the game._”
 
 ------------------
 
@@ -26,12 +26,12 @@ So that I can play with my chosen opponent
 >* ##### Scenario : Player wants to create a new game.
 	“_Given I’m on play game page,  
  When I click on create game,  
-Then I can create my own new game_”
+Then I should get my own new game_”
 
 >* ##### Scenario: Player wants a key so that he can share it with his friend.
 	“_Given I’m on play game page,  
 When I click on create game,  
-Then I can get a key to share it with my friend and ask him to join_”
+Then I should get a key to share it with my friend and ask him to join_”
 
 ---------
 
