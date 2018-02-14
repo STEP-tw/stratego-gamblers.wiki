@@ -1,4 +1,4 @@
-## piece model
+## Piece Model
 
 ### Properties
 * `rank` rank of playing piece
