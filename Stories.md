@@ -1,3 +1,85 @@
+
+## Pre-Setup
+### Entrance to the Game
+
+>As a Player,  
+I want to start the game,  
+So that I can enter into the game
+
+> #### Acceptance Criteria :
+
+>* ##### Scenario : New player wants to play the game.
+“_Given I’m on the landing page of the game,  
+When I click on Play Game button,  
+Then I can enter the game._”
+
+------------------
+
+### Create a new Game
+
+>As a Player,  
+I want to create a new game,  
+So that I can play with my chosen opponent
+
+> #### Acceptance Criteria :
+
+>* ##### Scenario : Player wants to create a new game.
+	“_Given I’m on play game page,  
+ When I click on create game,  
+Then I can create my own new game_”
+
+>* ##### Scenario: Player wants a key so that he can share it with his friend.
+	“_Given I’m on play game page,  
+When I click on create game,  
+Then I can get a key to share it with my friend and ask him to join_”
+
+---------
+
+
+>As a Player,  
+I want to know whether my opponent has joined game,  
+So that I will start placing my army.
+
+> #### Acceptance Criteria :
+
+>* ##### Scenario : Player wants to know his opponent status of join
+	“_Given I’m on play game page,  
+ When I click on create game,  
+Then I can know whether my opponent has joined game or not_”
+
+
+-----------
+
+### Join an existing game
+
+>As a Player,  
+I want to join an existing  game,  
+So that I can play the game with my chosen friend
+
+> #### Acceptance Criteria :
+
+>* ##### Scenario : Player wants to join an existing game.
+“_Given I’m on play game page and a game is already been created,  
+When I click on join game,  
+Then I can enter a key and join the game_”
+
+--------------------
+
+### Help
+
+>As a Player,  
+I want help page about game,  
+So that I can know rules and info about game
+
+> #### Acceptance Criteria :
+
+>* ##### Scenario : Player wants to know rules of game.
+“_Given I’m on landing game page,  
+When I click on Help option,  
+Then I can see the documentation of game_”
+
+-----------------
+
 ## Set-Up Phase
 
   ### View the grid
@@ -346,86 +428,3 @@ When me and my opponent both lose its last moving pieces,
 Then I want to be notified that the game is drawn_”
 
 -----------------------
-
-
-## Pre-Setup
-### Entrance to the Game
-
->As a Player,  
-I want to start the game,  
-So that I can enter into the game
-
-> #### Acceptance Criteria :
-
->* ##### Scenario : New player wants to play the game.
-“_Given I’m on the landing page of the game,  
-When I click on Play Game button,  
-Then I can enter the game._”
-
-------------------
-
-### Create a new Game
-
->As a Player,  
-I want to create a new game,  
-So that I can play with my chosen opponent
-
-> #### Acceptance Criteria :
-
->* ##### Scenario : Player wants to create a new game.
-	“_Given I’m on play game page,  
- When I click on create game,  
-Then I can create my own new game_”
-
->* ##### Scenario: Player wants a key so that he can share it with his friend.
-	“_Given I’m on play game page,  
-When I click on create game,  
-Then I can get a key to share it with my friend and ask him to join_”
-
----------
-
-
->As a Player,  
-I want to know whether my opponent has joined game,  
-So that I will start placing my army.
-
-> #### Acceptance Criteria :
-
->* ##### Scenario : Player wants to know his opponent status of join
-	“_Given I’m on play game page,  
- When I click on create game,  
-Then I can know whether my opponent has joined game or not_”
-
-
------------
-
-### Join an existing game
-
->As a Player,  
-I want to join an existing  game,  
-So that I can play the game with my chosen friend
-
-> #### Acceptance Criteria :
-
->* ##### Scenario : Player wants to join an existing game.
-“_Given I’m on play game page and a game is already been created,  
-When I click on join game,  
-Then I can enter a key and join the game_”
-
---------------------
-
-### Help
-
->As a Player,  
-I want help page about game,  
-So that I can know rules and info about game
-
-> #### Acceptance Criteria :
-
->* ##### Scenario : Player wants to know rules of game.
-“_Given I’m on landing game page,  
-When I click on Help option,  
-Then I can see the documentation of game_”
-
-
---------
