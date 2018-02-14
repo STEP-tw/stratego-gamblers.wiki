@@ -1,13 +1,15 @@
 STRATEGO
+# [[Home|Home]]
 # [[How To Play|How To Play]]
-# [[Game-flow-diagram|Game-flow-diagram]]
+# [[Game-Flow-Diagram|Game-Flow-Diagram]]
 # [[User Journey|User Journey]]
 # [[Mockup|Mockup]]
 # [[Stories|Stories]]
+#[[Features|Features]]
 # Models
  ## [[Game|Game]]
  ## [[Player|Player]]
- ## [[Playing piece|Playing piece]]
+ ## [[Playing Piece|Playing Piece]]
    ## [[Flag|Flag]]
    ## [[Bomb|Bomb]]
    ## [[Marshal|Marshal]]
@@ -17,5 +19,5 @@ STRATEGO
    ## [[Spy|Spy]]
  ## [[Battlefield|Battlefield]]
  ## [[Position|Position]]
+# [[Code style |Code style]]
 # [[Contributers|Contributers]]
-

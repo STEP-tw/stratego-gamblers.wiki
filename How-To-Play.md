@@ -1,5 +1,13 @@
-## game rules
+## Game Rules
 
 ![Stratego](img/FrontScreen.jpg)
 
-<!-- ![User Journey](img/user-journey.png) -->
+![About The Game](img/AboutTheGame.png)
+
+![Playing Pieces](img/playingPieces.jpg)
+
+![rules](img/rules.png)
+
+![attack](img/attack.png)
+
+![endGame](img/endGame.png)
