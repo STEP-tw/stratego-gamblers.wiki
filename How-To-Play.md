@@ -1,4 +1,4 @@
-## game rules
+## Game Rules
 
 ![Stratego](img/FrontScreen.jpg)
 
