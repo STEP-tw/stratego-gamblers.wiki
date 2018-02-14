@@ -2,4 +2,12 @@
 
 ![Stratego](img/FrontScreen.jpg)
 
-<!-- ![User Journey](img/user-journey.png) -->
+![About The Game](img/AboutTheGame.png)
+
+![Start The Game](img/StartGame.png)
+
+![rules](img/rules.png)
+
+![attack](img/attack.png)
+
+![endGame](img/endGame.png)
