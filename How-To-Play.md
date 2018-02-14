@@ -4,7 +4,7 @@
 
 ![About The Game](img/AboutTheGame.png)
 
-![Start The Game](img/StartGame.png)
+![Playing Pieces](img/playingPieces.jpg)
 
 ![rules](img/rules.png)
 
