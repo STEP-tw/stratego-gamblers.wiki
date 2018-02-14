@@ -420,7 +420,7 @@ I want to be notified about my defeat_”
 I want to notify as Game draw,  
 So that I can quit the game or try another game
 
->### Acceptance Criteria :
+>#### Acceptance Criteria :
 
 >* ##### Scenario: Player wants to be notified when the game is drawn
 “_Given the battle is going on,  
