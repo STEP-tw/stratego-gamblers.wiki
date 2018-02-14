@@ -8,7 +8,7 @@ STRATEGO
 # Models
  ## [[Game|Game]]
  ## [[Player|Player]]
- ## [[Playing piece|Playing piece]]
+ ## [[Playing Piece|Playing Piece]]
    ## [[Flag|Flag]]
    ## [[Bomb|Bomb]]
    ## [[Marshal|Marshal]]
