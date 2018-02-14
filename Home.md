@@ -3,4 +3,4 @@
 ### [Guidelines](Guide)
 ### [Stories](Stories)
 ### [User Journey](User-Journey)
-### [Snippets for vs-code](https://gist.github.com/ashishmahi/aa59f14582176b7d2996e45d1b1adb1e)
+### [Snippets for vs-code](https://gist.github.com/ashishmahi/0dcc0cbffae5d07a2878c29a6fac09dd)
