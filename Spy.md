@@ -1,4 +1,4 @@
-## spy
+## Spy
 
 
 ### Properties
