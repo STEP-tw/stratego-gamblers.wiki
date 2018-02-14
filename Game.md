@@ -1,1 +1,1 @@
-## gmae model
+## game model
