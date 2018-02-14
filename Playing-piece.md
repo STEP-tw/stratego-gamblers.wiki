@@ -16,4 +16,4 @@
 
 * `getPotentialMoves` gives back potential moves of itself when given its current location and all occupied pieces.
 
-* `isMovable` returns whether the piece is movable or not.
+* `isMovable` tells whether the piece is movable or not.
