@@ -8,12 +8,12 @@ so that I will place my army.
 
 > #### Acceptance Criteria :
 
->* #####  Scenario : Player wants to see his homeland
+>* ##### Scenario: Player wants to see his homeland
 “ _Given I’m on create game page,  
 When my friend joins the game,  
 Then I want to see my homeland_ ”
 
->* ##### Scenario : Player wants to see his homeland
+>* ##### Scenario: Player wants to see his homeland
 “ _Given I’m on join game page,  
 When I click on start battle,  
 Then I want to see my homeland_ ”
@@ -26,12 +26,12 @@ so that I will set my field.
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to see his army base
+>* ##### Scenario: Player wants to see his army base
  “_Given I’m on create game page,  
   When my friend joins the game,  
   Then I want to see my army base_ ”
 
->* ##### Scenario : Player wants to see his army base
+>* ##### Scenario: Player wants to see his army base
  “_Given I’m on join game page,  
   When I click on start battle,  
   Then I want to see my army base_”
@@ -44,12 +44,12 @@ So that I can come up with a strategy to deploy them.
 
 >#### Acceptance Criteria
 
->* ##### Scenario : Player wants to see his playing piece details
+>* ##### Scenario: Player wants to see his playing piece details
 “_Given I’m on create game page,  
 When my friend joins the game,  
 Then I want to see my playing piece details_ ”
 
->* ##### Scenario : Player wants to see his playing piece details
+>* ##### Scenario: Player wants to see his playing piece details
 “_Given I’m on join game page,  
 When I click on start battle,  
 Then I want to see my playing piece details_”
@@ -65,7 +65,7 @@ so that I can place my piece.
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to place a piece on homeland
+>* ##### Scenario: Player wants to place a piece on homeland
 “_Given I’m on setup page,  
 When I drag a piece from army base and drop it on homeland,  
 Then I will be able to put it on battlefield_”
@@ -79,32 +79,32 @@ so that I can start the game.
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to deploy his whole army
+>* ##### Scenario: Player wants to deploy his whole army
 “_Given I’m on setup page deployed a piece on homeland  
 When I deploy all the pieces  
 Then I must be able to click the ready button_”
 
 >* ##### Scenario : Player wants to start the battle
 “_Given I’m on setup page and have deployed my whole army on homeland,  
-When I click on Ready button.  
+When I click on the Ready button.  
 Then I want to see the whole battlefield_”
 
 
 ---------------------
 >As a Player,  
 I want to select a deployed piece,  
-so that I can remove it from battlefield.
+so that I can remove it from the battlefield.
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to remove a piece from battlefield
+>* ##### Scenario: Player wants to remove a piece from battlefield
 “_Given I’m on setup page and I have deployed few playing pieces on battlefield,  
 When I drag a piece from homeland and drop it on army base,  
 Then the piece should be removed from homeland_”
 
->* ##### Scenario : Player wants to remove a piece from battlefield
+>* ##### Scenario: Player wants to remove a piece from battlefield
 “_Given I’m on setup page and I have deployed few playing pieces on battlefield,  
-When I drag a piece from homeland and I dont drop it on army base,  
+When I drag a piece from homeland and I don't drop it on army base,  
 Then the piece should go back to its position on homeland_”
 
 ------------
@@ -123,12 +123,12 @@ so that game can be started.
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to announce that he is ready
+>* ##### Scenario: Player wants to announce that he is ready
 “_Given I’m on setup page and I have setup my army and my opponent is ready,  
 When I click on ready button,  
 Then the battle must be started_”
 
->* ##### Scenario : Player wants to announce that he is ready
+>* ##### Scenario: Player wants to announce that he is ready
 “_Given I’m on setup page and I have setup my army,  
 When I click on ready button,  
 Then I have to wait if my opponent is not ready_”
@@ -136,11 +136,11 @@ Then I have to wait if my opponent is not ready_”
 ------------
 
 >As a Player,  
-I want to see opponents status of ready ,  
+I want to see opponents status of ready,  
 so that game can be started.
 
 > #### Acceptance Criteria :
->* ##### Scenario : Player wants to know whether opponent is ready
+>* ##### Scenario: Player wants to know whether opponent is ready
 “_Given I’ m completed my setup and opponent is not ready,  
 When I click on ready button,  
 Then I should know my opponent is not ready_”
@@ -156,16 +156,16 @@ so that I can make my move.
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to see the whole battlefield
+>* ##### Scenario: Player wants to see the whole battlefield
 “_Given I am on setup page and have deployed my whole army on my homeland,  
 When I click on Ready,  
 Then I will see the whole battlefield_”  
 
->“_Given I am on setup page and have deployed my whole army on my homeland,  
+“_Given I am on setup page and have deployed my whole army on my homeland,  
 When I click on Ready,  
 Then I will see the whole battlefield and my army on it so that I will make my move_”  
 
->“_Given I am on setup page and have deployed my whole army on my homeland,  
+“_Given I am on setup page and have deployed my whole army on my homeland,  
 When I click on Ready,  
 Then I will see the whole battlefield and opponent army’s location_”
 
@@ -179,7 +179,7 @@ So that I can plan my move.
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to see his opponent movements on battlefield
+>* ##### Scenario: Player wants to see his opponent movements on battlefield
 “_Given the game has started,  
 When my opponents make a move of his playing piece,  
 Then my opponents playing piece moves to that location_”
@@ -192,7 +192,7 @@ So that I can continue my strategy
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to see his movements on battlefield
+>* ##### Scenario: Player wants to see his movements on battlefield
 “_Given the game has started,  
 When I make a move of my playing piece,  
 Then my playing piece moves to that location_”
@@ -203,11 +203,11 @@ Then my playing piece moves to that location_”
 
 >As a Player,  
 I want to select a piece from field,  
-so that I will be able move it.
+so that I will be able to move it.
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to select a piece to move it
+>* ##### Scenario: Player wants to select a piece to move it
 “_Given that the game has started and it is my turn to make a move,
 When I click on a piece,
 Then I will be able to move it_”
@@ -215,18 +215,18 @@ Then I will be able to move it_”
 ---------------
 
 >As a Player,  
-I want to move my selected piece at a potential location,  
+I want to move my selected piece to a potential location,  
 so that I can continue with my strategy.
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to move his playing piece
+>* ##### Scenario: Player wants to move his playing piece
 “_Given it is my turn and I have selected a piece,  
-When I click on one of my potential position,  
+When I click on one of my potential positions,  
 Then my selected playing piece moves there_”
 
->“_Given it is my turn and I have selected a piece,  
-When I click on a invalid position,  
+“_Given it is my turn and I have selected a piece,  
+When I click on an invalid position,  
 Then my selected should not move there_”
 
 ----------------------
@@ -234,17 +234,17 @@ Then my selected should not move there_”
 
 >As a player  
 I want to know who’s turn it is,  
-So that i know whether I have to play my turn or wait for opponent to finish.
+So that I know whether I have to play my turn or wait for the opponent to finish.
 
 >#### Acceptance Criteria :
 
->* ##### Scenario : Player wants to know his play turn
-“_Given I’m playing ,  
+>* ##### Scenario: Player wants to know his play turn
+“_Given I’m playing,  
 When it is   my turn,  
 Then I have to know it is my turn_”
 
->* ##### Scenario : Player wants to know opponent's playing turn
-“_Given I’m playing ,  
+>* ##### Scenario: Player wants to know opponent's playing turn
+“_Given I’m playing,  
 When it is   opponent’s turn,  
 Then I have to know it is opponent’s turn_ ”
 
@@ -255,23 +255,23 @@ Then I have to know it is opponent’s turn_ ”
 ### Attack
 
 >As a player,  
-I want to attack on opponent’s piece,  
+I want to attack opponent’s piece,  
 So that I will kill the opponent’s piece  
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to attack an opponent’s playing piece
+>* ##### Scenario: Player wants to attack an opponent’s playing piece
 “_Given I have selected a playing piece,  
-When I attack on opponent’s piece,  
+When I attack  opponent’s piece,  
 Then if it is of lower rank than my playing piece I should kill it_”
 
->“_Given I have selected a playing piece,  
-When I attack on opponent’s piece,  
+“_Given I have selected a playing piece,  
+When I attack opponent’s piece,  
 Then if it is of higher rank than my playing piece I will be killed_”
 
->“_Given I have selected a playing piece,  
-When I attack on opponent’s piece,  
-Then if it is of same rank than my playing piece and opponent’s playing piece both are killed_”
+“_Given I have selected a playing piece,  
+When I attack opponent’s piece,  
+Then if it is of the same rank than my playing piece and opponent’s playing piece both are killed_”
 
  --------------------
 
@@ -284,9 +284,9 @@ so that I can win the game.
 
 > #### Acceptance Criteria :
 
->* ####Scenario : Player wants to win the game
+>* #### Scenario: Player wants to win the game
 “_Given that I have selected my piece,  
-When I attacked on opponent’s flag,  
+When I attacked  opponent’s flag,  
 Then I win the game_”
 
 ------
@@ -297,7 +297,7 @@ so that I can so that I can win the game.
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to win the game
+>* ##### Scenario: Player wants to win the game
 “_Given that I have selected my piece,  
 When I killed opponent’s last moving piece,  
 Then I win the battle_”
@@ -311,7 +311,7 @@ so that I can celebrate my victory.
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to be notified about his victory
+>* ##### Scenario: Player wants to be notified about his victory
 “_Given the battle is going on,  
 When I win the battle,  
 I want to be notified about my victory_”
@@ -324,7 +324,7 @@ So that I can quit the game or try another game
 
 > #### Acceptance Criteria :
 
->* ##### Scenario : Player wants to be notified about his defeat
+>* ##### Scenario: Player wants to be notified about his defeat
 “_Given the battle is going on,  
 When I lose the battle,  
 I want to be notified about my defeat_”
@@ -340,7 +340,7 @@ So that I can quit the game or try another game
 
 >### Acceptance Criteria :
 
->* ##### Scenario : Player wants to be notified when the game is drawn
+>* ##### Scenario: Player wants to be notified when the game is drawn
 “_Given the battle is going on,  
 When me and my opponent both lose its last moving pieces,  
 Then I want to be notified that the game is drawn_”
@@ -377,7 +377,7 @@ So that I can play with my chosen opponent
  When I click on create game,  
 Then I can create my own new game_”
 
->* ##### Scenario : Player wants a key so that he can share it with his friend.
+>* ##### Scenario: Player wants a key so that he can share it with his friend.
 	“_Given I’m on play game page,  
 When I click on create game,  
 Then I can get a key to share it with my friend and ask him to join_”
@@ -417,7 +417,7 @@ Then I can enter a key and join the game_”
 ### Help
 
 >As a Player,  
-I want help about game,  
+I want help page about game,  
 So that I can know rules and info about game
 
 > #### Acceptance Criteria :
