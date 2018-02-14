@@ -18,4 +18,5 @@ STRATEGO
    ## [[Spy|Spy]]
  ## [[Battlefield|Battlefield]]
  ## [[Position|Position]]
+#[[Code style |Code style]]
 # [[Contributers|Contributers]]
