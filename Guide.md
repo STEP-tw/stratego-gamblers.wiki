@@ -47,7 +47,7 @@ Stratego/
 ├─ .editorconfig
 ├─ package.json
 ├─ server.js
-└─ pre-commit.sh
+└─ app.js
 ```
 #### Setup for development ####
  To contribute for this project you should follow this process:-
@@ -55,13 +55,13 @@ Stratego/
  ```
  > git clone https://github.com/STEP-tw/stratego-gamblers.git
  ```
-2. Create a softlink to pre-commit hook file from hooks folder
+2. Install dependencies
  ```
-  > ln -s ./pre-commit.sh .git/hooks/pre-commit
+  > npm build
  ```
-3. Install dependencies
- ```bash
- > npm install
+3. start server
+ ```
+ > npm start
  ```
 
 #### Contribution ####
