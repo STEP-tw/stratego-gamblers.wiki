@@ -3,11 +3,12 @@
 ## Properties
 * X co-ord
 * Y co-ord
-* Piece
+* Location ID
+
 ---------
 ## Method
 * `getCoord`  return x and y coord
-* `toString` return string representation of coord
+* `getLocationId` return LocationId
 
 * `addPiece` adds pieces
 * `removePiece` removes piece
