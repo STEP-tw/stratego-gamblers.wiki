@@ -1,4 +1,1 @@
-##  Ashish
-##  Ankur
-##  Sayima
-##  Rahul
+![Contributers](img/project-team.jpg)
