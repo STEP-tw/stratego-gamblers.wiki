@@ -1,19 +1,5 @@
 
 ## Pre-Setup
-### Entrance to the game
-
->As a Player,  
-I want to start the game,  
-So that I can enter into the game
-
-> #### Acceptance Criteria :
-
->* ##### Scenario : New player wants to play the game.
-“_Given I’m on the landing page of the game,  
-When I click on Play Game button,  
-Then I should enter the game._”
-
-------------------
 
 ### Create a new game
 
