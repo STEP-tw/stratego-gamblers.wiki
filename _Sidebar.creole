@@ -20,4 +20,4 @@ STRATEGO
  ## [[Battlefield|Battlefield]]
  ## [[Position|Position]]
 # [[Code style |Code style]]
-# [[Contributers|Contributers]]
+# [[Contributors|Contributers]]
