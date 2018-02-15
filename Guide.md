@@ -51,7 +51,7 @@ Stratego/
 ```
 #### Setup for development ####
  To contribute for this project you should follow this process:-
-1. clone the repository
+1. Clone the repository
  ```
  > git clone https://github.com/STEP-tw/stratego-gamblers.git
  ```
@@ -59,7 +59,7 @@ Stratego/
  ```
   > npm run-script build
  ```
-3. start server
+3. Start server
  ```
  > npm start
  ```
