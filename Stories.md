@@ -276,8 +276,8 @@ so that I will be able to move it.
 > #### Acceptance Criteria :
 
 >* ##### Scenario: Player wants to select a piece to move it
-“_Given that the game has started and it is my turn to make a move,
-When I click on a piece,
+“_Given that the game has started and it is my turn to make a move,  
+When I click on a piece,  
 Then I will be able to move it_”
 
 ---------------
