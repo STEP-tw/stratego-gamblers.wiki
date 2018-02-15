@@ -15,5 +15,4 @@
 * View battlefield
 * Move a piece
 * Show turns
-* Display message on opponents turn
 * Display message on game ends
