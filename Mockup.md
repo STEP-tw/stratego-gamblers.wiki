@@ -54,6 +54,12 @@
 #### After killing opponent's piece it occupies opponent's piece position and killed piece will be added in respective captured army-
 ![Playing-Phase](img/playing/playing7.png)
 
+#### On mouse hovering over surrender the surrender button gets a black border-
+![Playing-Phase](img/playing/playing24.png)
+
+#### On clicking surrender button a pop-up message pops up asking player if sure about surrender-
+![Playing-Phase](img/playing/playing25.png)
+
 #### Scout can move till it finds an obstruction in it's path-
 ![Playing-Phase](img/playing/playing8.png)
 
