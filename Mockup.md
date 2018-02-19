@@ -1,4 +1,4 @@
-# mockups
+# Mockups
 ## PRE-SETUP-PHASE
 ### Landing page:
 ![Landing page](img/setUp/landing.png)
