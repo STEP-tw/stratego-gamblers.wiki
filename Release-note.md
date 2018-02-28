@@ -31,14 +31,9 @@ Stratego is a game in which you need to capture the flag of your opponent while 
 * Multiple Games running at a time.
 * View all Hosted Games.
 ## Fixed Issues
-* Ready button should be shown after all the ships are placed.
-* Hit and Miss dots  should be of same size.
-* Remove alphabet  (‘x’) from  close button.
-* About game background theme should match the game theme.
-* Consistent theme for titles and buttons.
-## Known Issues, Limitations & Restrictions
-* If two users hit the home page at a time both are seeing host game option.
-* On double clicking the ships for repositioning the becomes rotatable and repositionable both.
+*
+* ## Known Issues, Limitations & Restrictions
+*
 
 
 
