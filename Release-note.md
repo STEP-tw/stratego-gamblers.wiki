@@ -28,12 +28,10 @@ Stratego is a game in which you need to capture the flag of your opponent while 
       2. Display defeat message when you lost.
 * Multiple people can play game.
 ## Dropped Features
-* Multiple Games running at a time.
-* View all Hosted Games.
-## Fixed Issues
-*
+
+
 * ## Known Issues, Limitations & Restrictions
-*
+* Can't play more than one game simultaneously.
 
 
 
