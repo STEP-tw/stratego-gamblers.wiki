@@ -1,3 +1,2 @@
 # STRATEGO 
-***
       -By Gamblers
