@@ -41,7 +41,7 @@ Stratego is a game in which you need to capture the flag of your opponent while 
 * On double clicking the ships for repositioning the becomes rotatable and repositionable both.
 
 
-Add CommentCollapse 
-Message Input
 
-Message @sayimat
+
+
+
