@@ -1,6 +1,5 @@
 # STRATEGO-GAMBLERS
 ***
-### [Release note](Releasenote)
 ### [Guidelines](Guide)
 ### [Stories](Stories)
 ### [User Journey](User-Journey)
