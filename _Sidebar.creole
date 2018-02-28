@@ -21,3 +21,4 @@ STRATEGO
  ## [[Position|Position]]
 # [[Code style |Code style]]
 # [[Contributors|Contributers]]
+#  [[Release note|Release Note]]
