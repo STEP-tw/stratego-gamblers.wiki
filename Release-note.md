@@ -1,5 +1,6 @@
 # STRATEGO  
 ### (v1.0.0)
+### Release Date: 28 Feb 2018
 ## Introduction
 Stratego is a game in which you need to capture the flag of your opponent while defending your own flag. To capture the flag you use your army of 10 pieces. Pieces have a rank and represent individual officers and soldiers in an army. In addition to those ranked pieces you can use bombs to protect your flag.
 ## Features
@@ -26,15 +27,12 @@ Stratego is a game in which you need to capture the flag of your opponent while 
 * End Game:
       1. Display victory message when you won.
       2. Display defeat message when you lost.
-* Multiple people can play game.
 ## Dropped Features
+* Show animated movement of pieces when player moves his playing piece.
 
 
-* ## Known Issues, Limitations & Restrictions
+## Known Issues, Limitations & Restrictions
 * Can't play more than one game simultaneously.
+* When a player quit game by closing window then other player is unaware about that.
 
-
-
-
-
-
+# [How to play ?](How-To-Play)
